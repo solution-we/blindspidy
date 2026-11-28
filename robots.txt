@@ -4,4 +4,4 @@ Disallow: /admin
 Disallow: /admin.html
 Disallow: /api/
 
-Sitemap: https://blindspidy-three.vercel.app/sitemap.xml
+Sitemap: https://blindspidy.vercel.app/sitemap.xml
